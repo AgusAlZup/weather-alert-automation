@@ -1,0 +1,22 @@
+{
+  "name": "weather-alert-automation",
+  "version": "1.0.0",
+  "description": "Automatización n8n para alertas de clima",
+  "main": "index.js",
+  "scripts": {
+    "start": "n8n start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "n8n",
+    "automation",
+    "weather",
+    "alerts"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "n8n-core": "^1.0.0",
+    "axios": "^1.6.0"
+  }
+}
